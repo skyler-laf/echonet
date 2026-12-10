@@ -1,0 +1,239 @@
+{
+  "val": {
+    "n": 1279,
+    "checks": {
+      "eligible": 1279,
+      "excluded": 9,
+      "exclusion_reasons": {
+        "shorter than one 32x2 clip": 9
+      },
+      "excluded_files": [
+        "0X13E488CF5C7C934C.avi",
+        "0X2F82938DF2A52427.avi",
+        "0X36BD2518C9D15985.avi",
+        "0X3E73331470DA4030.avi",
+        "0X47EDDE2F8004F754.avi",
+        "0X588C869314F5D067.avi",
+        "0X740E3E79F3D8FD83.avi",
+        "0X7E1703D6C05CEE3F.avi",
+        "0XC89A68BA0AA0A11.avi"
+      ],
+      "clips_per_condition": 3837,
+      "pair_frame_mismatches": 0,
+      "starts_match_phase4": true,
+      "max_frame_is_max": true,
+      "min_frame_is_min": true,
+      "zero_area_range_clips": 0,
+      "nonfinite_predictions": 0,
+      "clips_with_max_tie": 53,
+      "clips_with_min_tie": 81,
+      "single0_frames_match": true,
+      "single0_max_abs_pred_diff": 0.0
+    },
+    "models": {
+      "Random": {
+        "mae": 6.603395757134287,
+        "mae_range": [
+          6.5596939569947335,
+          6.627484151167415
+        ],
+        "rmse": 8.817781688512026,
+        "mean_signed_error": -0.4270199981938945
+      },
+      "Pair": {
+        "mae": 4.520039754744516,
+        "mae_range": [
+          4.509180297555791,
+          4.533882991971944
+        ],
+        "rmse": 5.997032841543882,
+        "mean_signed_error": 0.7589231685420419
+      },
+      "Shuffled": {
+        "mae": 4.399318013956337,
+        "mae_range": [
+          4.3763002109068045,
+          4.417810567127691
+        ],
+        "rmse": 5.865054226651054,
+        "mean_signed_error": 0.17963703961482638
+      },
+      "Ordered": {
+        "mae": 4.106321648094841,
+        "mae_range": [
+          4.106321648094841,
+          4.106321648094841
+        ],
+        "rmse": 5.425294403289504,
+        "mean_signed_error": 0.391408748886959
+      },
+      "Max": {
+        "mae": 7.368963898367096,
+        "mae_range": [
+          7.368963898367096,
+          7.368963898367096
+        ],
+        "rmse": 9.77839870885294,
+        "mean_signed_error": -2.103042950408463
+      },
+      "Min": {
+        "mae": 6.136801611780703,
+        "mae_range": [
+          6.136801611780703,
+          6.136801611780703
+        ],
+        "rmse": 8.586439616238952,
+        "mean_signed_error": 1.9356859912497222
+      }
+    },
+    "diffs": {
+      "Random_vs_Max": {
+        "diff": -0.7655681412328085,
+        "ci": [
+          -0.9460988246909227,
+          -0.5918247663638155
+        ]
+      },
+      "Random_vs_Min": {
+        "diff": 0.4665941453535838,
+        "ci": [
+          0.28520869699680745,
+          0.6538172470108936
+        ]
+      },
+      "Max_vs_Pair": {
+        "diff": 2.8489241436225785,
+        "ci": [
+          2.538101791666389,
+          3.170985637958117
+        ]
+      },
+      "Min_vs_Pair": {
+        "diff": 1.616761857036186,
+        "ci": [
+          1.363462625296862,
+          1.8733833029371363
+        ]
+      }
+    }
+  },
+  "test": {
+    "n": 1266,
+    "checks": {
+      "eligible": 1266,
+      "excluded": 11,
+      "exclusion_reasons": {
+        "shorter than one 32x2 clip": 10,
+        "not in Phase 0 predictions": 1
+      },
+      "excluded_files": [
+        "0X1ACB73BE8C1F2C0C.avi",
+        "0X1C8C0CE25970C40.avi",
+        "0X1CF4B07994B62DBB.avi",
+        "0X4225D03BC0BFD7BA.avi",
+        "0X47DBEA2F11240016.avi",
+        "0X4C81F018685C5333.avi",
+        "0X574915FE8F47DA9D.avi",
+        "0X5F40FC2C2367EA92.avi",
+        "0X69447E46FEDD2A3F.avi",
+        "0XB11B61E6027ABCE.avi",
+        "0X5DD5283AC43CCDD1.avi"
+      ],
+      "clips_per_condition": 3798,
+      "pair_frame_mismatches": 0,
+      "starts_match_phase4": true,
+      "max_frame_is_max": true,
+      "min_frame_is_min": true,
+      "zero_area_range_clips": 0,
+      "nonfinite_predictions": 0,
+      "clips_with_max_tie": 74,
+      "clips_with_min_tie": 93
+    },
+    "models": {
+      "Random": {
+        "mae": 6.728022858751392,
+        "mae_range": [
+          6.688980800308582,
+          6.781371699278573
+        ],
+        "rmse": 9.081301268173219,
+        "mean_signed_error": -0.051755517591931345
+      },
+      "Pair": {
+        "mae": 4.705496174735239,
+        "mae_range": [
+          4.695454329243895,
+          4.712941203920275
+        ],
+        "rmse": 6.388886220566487,
+        "mean_signed_error": 1.025483231543377
+      },
+      "Shuffled": {
+        "mae": 4.366677599814687,
+        "mae_range": [
+          4.346974633696584,
+          4.385826567560842
+        ],
+        "rmse": 5.857796512710621,
+        "mean_signed_error": 0.5131102569447372
+      },
+      "Ordered": {
+        "mae": 4.138934340400654,
+        "mae_range": [
+          4.138934340400654,
+          4.138934340400654
+        ],
+        "rmse": 5.542079037049254,
+        "mean_signed_error": 0.5786450140101377
+      },
+      "Max": {
+        "mae": 7.543866651713286,
+        "mae_range": [
+          7.543866651713286,
+          7.543866651713286
+        ],
+        "rmse": 9.952888537409526,
+        "mean_signed_error": -1.6931825506612546
+      },
+      "Min": {
+        "mae": 6.2577421588844855,
+        "mae_range": [
+          6.2577421588844855,
+          6.2577421588844855
+        ],
+        "rmse": 8.808700624835174,
+        "mean_signed_error": 2.0902702938831665
+      }
+    },
+    "diffs": {
+      "Random_vs_Max": {
+        "diff": -0.8158437929618939,
+        "ci": [
+          -0.9940164661630599,
+          -0.6410240852089035
+        ]
+      },
+      "Random_vs_Min": {
+        "diff": 0.4702806998669068,
+        "ci": [
+          0.2778756123172781,
+          0.6564518600990235
+        ]
+      },
+      "Max_vs_Pair": {
+        "diff": 2.8383704769780476,
+        "ci": [
+          2.5046152699415694,
+          3.167886235442299
+        ]
+      },
+      "Min_vs_Pair": {
+        "diff": 1.552245984149247,
+        "ci": [
+          1.2951246080911127,
+          1.8182654206874826
+        ]
+      }
+    }
+  }
+}

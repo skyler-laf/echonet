@@ -4,6 +4,7 @@ import torch
 import torchvision
 import scipy.signal
 import echonet
+import matplotlib.pyplot as plt
 
 # --------------------------------------------------
 # Selected real TEST video
@@ -123,3 +124,37 @@ with open(output_csv, "w") as f:
         )
 
 print("Saved:", output_csv)
+
+# --------------------------------------------------
+# Save visual of one real systolic frame
+# --------------------------------------------------
+frame_id = 24
+
+original = video[:, frame_id, :, :].transpose(1, 2, 0)
+original = np.clip(original, 0, 255).astype(np.uint8)
+
+predicted_mask = mask[frame_id]
+
+# Create overlay
+overlay = original.copy()
+overlay[predicted_mask, 0] = 255
+
+fig, axes = plt.subplots(1, 3, figsize=(12, 4))
+
+axes[0].imshow(original)
+axes[0].set_title("Original Frame 24")
+axes[0].axis("off")
+
+axes[1].imshow(predicted_mask, cmap="gray")
+axes[1].set_title("Predicted LV Mask")
+axes[1].axis("off")
+
+axes[2].imshow(overlay)
+axes[2].set_title("LV Segmentation Overlay")
+axes[2].axis("off")
+
+plt.tight_layout()
+plt.savefig("frame24_segmentation.png", dpi=200)
+plt.close()
+
+print("Saved: frame24_segmentation.png")
